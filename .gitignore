@@ -1,0 +1,44 @@
+# Created by Gemini
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.aexp
+*.agde
+*.dex
+/build/
+/app/build/
+/captures/
+.DS_Store
+.gradle
+.idea
+/misc.xml
+/vcs.xml
+/modules.xml
+/codeStyles/
+/inspectionProfiles/
+*.iml
+*.hprof
+*.keystore
+*.cer
+*.private_key
+/local.properties
+/google-services.json
+/app/google-services.json
+
+# Firebase
+firebase-debug.log
+firebase.json
+
+# Functions
+/functions/node_modules/
+/functions/lib/
+/functions/.runtimeconfig.json
+/functions/package-lock.json
+
+# Other
+*.log
+*.lock
+*~
+*.swp

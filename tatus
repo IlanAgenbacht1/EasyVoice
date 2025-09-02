@@ -1,0 +1,29 @@
+[33mcommit 6730f2cc3855d6df9cfdedf8d87f03d0a53a8011[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Ilan Agenbacht <ilanagenbacht@gmail.com>
+Date:   Sat Aug 30 18:50:02 2025 +0200
+
+    Major refactorings and continued update prompts redesign
+
+[33mcommit abcbdf889f6909042d0867bdf448ac35b3efeb45[m[33m ([m[1;32mfirebender/ui-sync-indicator-position-827[m[33m)[m
+Author: Ilan Agenbacht <ilanagenbacht@gmail.com>
+Date:   Fri Aug 15 20:44:50 2025 +0200
+
+    Major refactorings and continued update prompts redesign
+
+[33mcommit c4c3e82e22d1f5be7965f44449229f6c62e79a55[m
+Author: Ilan Agenbacht <ilanagenbacht@gmail.com>
+Date:   Wed Aug 13 22:48:34 2025 +0200
+
+    Expanded prompt system. Added text and structure formatter.
+
+[33mcommit 102a7235b2567a1661abc8cf9db4a332366e853a[m
+Author: Ilan Agenbacht <ilanagenbacht@gmail.com>
+Date:   Wed Aug 13 19:24:55 2025 +0200
+
+    Expanded prompt system. Added "analyst" and a command cleaner.
+
+[33mcommit 3de100da56886a9ffcdcdace0f588375607b299a[m
+Author: Ilan Agenbacht <ilanagenbacht@gmail.com>
+Date:   Wed Aug 13 15:38:08 2025 +0200
+
+    Test
