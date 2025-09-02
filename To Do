@@ -4,7 +4,7 @@ Dynamic settings:
 1. What type of assistant do we have? What is most relevant to the user? CRM? Shopping lists? etc
 2. Entirely different set of prompts? Or simply introduce the prompt differently such as "You are a CRM assistant....." or "You are a shopping list assistant...."
 3. The UI could respond dynamically to these, could also use the AI (gpt 5?) to generate a theme?
-4. Research needed on this, how are people using trello?
+4. Research needed on this, how are people most commonly using trello?
 
 Database:
 
