@@ -1,5 +1,7 @@
 package com.example.easyvoice.networking
 
+import com.example.easyvoice.BuildConfig
+
 import android.content.Context
 import android.util.Log
 import com.example.easyvoice.ai.prompts.UtilityPrompts
@@ -35,7 +37,7 @@ class OpenAIClient(private val context: Context) {
         private const val OPENAI_CHAT_URL = "https://api.openai.com/v1/chat/completions"
         private const val OPENAI_TRANSCRIPTIONS_URL =
             "https://api.openai.com/v1/audio/transcriptions"
-        private const val API_KEY = "YOUR_API_KEY" // TODO: Replace with your API key
+        private val API_KEY = BuildConfig.OPENAI_API_KEY
         private val JSON = "application/json; charset=utf-8".toMediaType()
     }
 
